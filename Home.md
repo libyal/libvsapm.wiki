@@ -1,11 +1,9 @@
 libvsapm is a library to access the Apple Partition Map (APM) volume system format.
 
-Note that this project currently only focuses on the analysis of the format.
-
 Project information:
 
 * Status: experimental
-* Licence: LGPLv3+
+* Licence: LGPL-3.0-or-later
 
 For more information see:
 
